@@ -1,0 +1,49 @@
+{
+  "mesas": [
+    {
+      "id": 1,
+      "nombre": "Mesa 1",
+      "items": [
+        { "nombre": "Majadito de pollo", "cantidad": 2, "precio_unitario": 45.0 },
+        { "nombre": "Sopa de mani", "cantidad": 1, "precio_unitario": 28.0 },
+        { "nombre": "Refresco de mocochinchi", "cantidad": 2, "precio_unitario": 12.0 },
+        { "nombre": "Cerveza Pacena 620ml", "cantidad": 3, "precio_unitario": 22.0 }
+      ]
+    },
+    {
+      "id": 2,
+      "nombre": "Mesa 2",
+      "items": [
+        { "nombre": "Pacumutu", "cantidad": 1, "precio_unitario": 55.0 },
+        { "nombre": "Sonso de yuca", "cantidad": 1, "precio_unitario": 20.0 },
+        { "nombre": "Limonada natural", "cantidad": 2, "precio_unitario": 14.0 }
+      ]
+    },
+    {
+      "id": 3,
+      "nombre": "Mesa 3",
+      "items": [
+        { "nombre": "Locro de gallina", "cantidad": 3, "precio_unitario": 38.0 },
+        { "nombre": "Cuñape", "cantidad": 6, "precio_unitario": 5.0 },
+        { "nombre": "Api con leche", "cantidad": 3, "precio_unitario": 10.0 },
+        { "nombre": "Agua mineral 500ml", "cantidad": 3, "precio_unitario": 8.0 }
+      ]
+    },
+    {
+      "id": 4,
+      "nombre": "Mesa 4",
+      "items": [
+        { "nombre": "Bistec a lo pobre", "cantidad": 4, "precio_unitario": 48.0 },
+        { "nombre": "Ensalada mixta", "cantidad": 2, "precio_unitario": 18.0 },
+        { "nombre": "Cerveza Huari 620ml", "cantidad": 5, "precio_unitario": 22.0 },
+        { "nombre": "Gaseosa 500ml", "cantidad": 2, "precio_unitario": 10.0 },
+        { "nombre": "Cafe negro", "cantidad": 4, "precio_unitario": 8.0 }
+      ]
+    },
+    {
+      "id": 5,
+      "nombre": "Mesa 5",
+      "items": []
+    }
+  ]
+}
